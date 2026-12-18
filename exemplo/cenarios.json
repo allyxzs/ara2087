@@ -1,0 +1,64 @@
+{
+  "scenarios": [
+    {
+      "name": "Woolly mammoth proxy",
+      "genome": 82,
+      "habitat": 55,
+      "ecology": 78,
+      "surrogate": 64,
+      "ethics_risk": 68,
+      "cost_musd": 420,
+      "years": 18
+    },
+    {
+      "name": "Passenger pigeon flock",
+      "genome": 74,
+      "habitat": 62,
+      "ecology": 70,
+      "surrogate": 71,
+      "ethics_risk": 52,
+      "cost_musd": 95,
+      "years": 11
+    },
+    {
+      "name": "Thylacine return",
+      "genome": 88,
+      "habitat": 71,
+      "ecology": 84,
+      "surrogate": 58,
+      "ethics_risk": 61,
+      "cost_musd": 180,
+      "years": 13
+    },
+    {
+      "name": "Quagga-like zebra",
+      "genome": 66,
+      "habitat": 80,
+      "ecology": 63,
+      "surrogate": 90,
+      "ethics_risk": 38,
+      "cost_musd": 45,
+      "years": 7
+    },
+    {
+      "name": "Steller sea cow",
+      "genome": 41,
+      "habitat": 35,
+      "ecology": 76,
+      "surrogate": 22,
+      "ethics_risk": 79,
+      "cost_musd": 650,
+      "years": 30
+    },
+    {
+      "name": "Heath hen revival",
+      "genome": 79,
+      "habitat": 84,
+      "ecology": 68,
+      "surrogate": 83,
+      "ethics_risk": 34,
+      "cost_musd": 38,
+      "years": 6
+    }
+  ]
+}
